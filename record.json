@@ -1,0 +1,4036 @@
+[
+  {
+    "timestamp_ms": 1066,
+    "action": {
+      "MouseMove": {
+        "x": 1407,
+        "y": 888
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1074,
+    "action": {
+      "MouseMove": {
+        "x": 1404,
+        "y": 886
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1080,
+    "action": {
+      "MouseMove": {
+        "x": 1398,
+        "y": 884
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1088,
+    "action": {
+      "MouseMove": {
+        "x": 1390,
+        "y": 879
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1096,
+    "action": {
+      "MouseMove": {
+        "x": 1381,
+        "y": 873
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1104,
+    "action": {
+      "MouseMove": {
+        "x": 1365,
+        "y": 865
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1112,
+    "action": {
+      "MouseMove": {
+        "x": 1343,
+        "y": 851
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1120,
+    "action": {
+      "MouseMove": {
+        "x": 1319,
+        "y": 837
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1128,
+    "action": {
+      "MouseMove": {
+        "x": 1295,
+        "y": 821
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1136,
+    "action": {
+      "MouseMove": {
+        "x": 1267,
+        "y": 803
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1144,
+    "action": {
+      "MouseMove": {
+        "x": 1235,
+        "y": 783
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1150,
+    "action": {
+      "MouseMove": {
+        "x": 1199,
+        "y": 759
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1158,
+    "action": {
+      "MouseMove": {
+        "x": 1167,
+        "y": 735
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1166,
+    "action": {
+      "MouseMove": {
+        "x": 1131,
+        "y": 711
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1174,
+    "action": {
+      "MouseMove": {
+        "x": 1097,
+        "y": 689
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1182,
+    "action": {
+      "MouseMove": {
+        "x": 1061,
+        "y": 665
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1190,
+    "action": {
+      "MouseMove": {
+        "x": 1025,
+        "y": 645
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1198,
+    "action": {
+      "MouseMove": {
+        "x": 989,
+        "y": 627
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1206,
+    "action": {
+      "MouseMove": {
+        "x": 953,
+        "y": 609
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1214,
+    "action": {
+      "MouseMove": {
+        "x": 919,
+        "y": 591
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1220,
+    "action": {
+      "MouseMove": {
+        "x": 885,
+        "y": 575
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1228,
+    "action": {
+      "MouseMove": {
+        "x": 851,
+        "y": 557
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1236,
+    "action": {
+      "MouseMove": {
+        "x": 817,
+        "y": 539
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1244,
+    "action": {
+      "MouseMove": {
+        "x": 785,
+        "y": 523
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1252,
+    "action": {
+      "MouseMove": {
+        "x": 753,
+        "y": 507
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1260,
+    "action": {
+      "MouseMove": {
+        "x": 719,
+        "y": 487
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1268,
+    "action": {
+      "MouseMove": {
+        "x": 687,
+        "y": 467
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1276,
+    "action": {
+      "MouseMove": {
+        "x": 655,
+        "y": 445
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1284,
+    "action": {
+      "MouseMove": {
+        "x": 621,
+        "y": 421
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1290,
+    "action": {
+      "MouseMove": {
+        "x": 591,
+        "y": 397
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1298,
+    "action": {
+      "MouseMove": {
+        "x": 565,
+        "y": 369
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1306,
+    "action": {
+      "MouseMove": {
+        "x": 541,
+        "y": 341
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1314,
+    "action": {
+      "MouseMove": {
+        "x": 521,
+        "y": 313
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1322,
+    "action": {
+      "MouseMove": {
+        "x": 497,
+        "y": 283
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1330,
+    "action": {
+      "MouseMove": {
+        "x": 477,
+        "y": 253
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1338,
+    "action": {
+      "MouseMove": {
+        "x": 457,
+        "y": 221
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1346,
+    "action": {
+      "MouseMove": {
+        "x": 441,
+        "y": 191
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1354,
+    "action": {
+      "MouseMove": {
+        "x": 423,
+        "y": 155
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1360,
+    "action": {
+      "MouseMove": {
+        "x": 411,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1368,
+    "action": {
+      "MouseMove": {
+        "x": 403,
+        "y": 97
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1376,
+    "action": {
+      "MouseMove": {
+        "x": 399,
+        "y": 71
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1384,
+    "action": {
+      "MouseMove": {
+        "x": 397,
+        "y": 45
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1392,
+    "action": {
+      "MouseMove": {
+        "x": 395,
+        "y": 23
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1400,
+    "action": {
+      "MouseMove": {
+        "x": 395,
+        "y": 5
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1408,
+    "action": {
+      "MouseMove": {
+        "x": 393,
+        "y": 0
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1416,
+    "action": {
+      "MouseMove": {
+        "x": 391,
+        "y": 0
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1422,
+    "action": {
+      "MouseMove": {
+        "x": 390,
+        "y": 0
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1430,
+    "action": {
+      "MouseMove": {
+        "x": 388,
+        "y": 0
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1438,
+    "action": {
+      "MouseMove": {
+        "x": 388,
+        "y": 0
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1602,
+    "action": {
+      "MouseMove": {
+        "x": 387,
+        "y": 1
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1610,
+    "action": {
+      "MouseMove": {
+        "x": 385,
+        "y": 2
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1618,
+    "action": {
+      "MouseMove": {
+        "x": 381,
+        "y": 5
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1626,
+    "action": {
+      "MouseMove": {
+        "x": 374,
+        "y": 8
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1634,
+    "action": {
+      "MouseMove": {
+        "x": 366,
+        "y": 14
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1640,
+    "action": {
+      "MouseMove": {
+        "x": 353,
+        "y": 19
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1648,
+    "action": {
+      "MouseMove": {
+        "x": 340,
+        "y": 28
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1656,
+    "action": {
+      "MouseMove": {
+        "x": 329,
+        "y": 33
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1664,
+    "action": {
+      "MouseMove": {
+        "x": 319,
+        "y": 38
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1672,
+    "action": {
+      "MouseMove": {
+        "x": 310,
+        "y": 42
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1680,
+    "action": {
+      "MouseMove": {
+        "x": 302,
+        "y": 47
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1688,
+    "action": {
+      "MouseMove": {
+        "x": 293,
+        "y": 51
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1696,
+    "action": {
+      "MouseMove": {
+        "x": 284,
+        "y": 56
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1704,
+    "action": {
+      "MouseMove": {
+        "x": 273,
+        "y": 60
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1710,
+    "action": {
+      "MouseMove": {
+        "x": 263,
+        "y": 64
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1718,
+    "action": {
+      "MouseMove": {
+        "x": 254,
+        "y": 67
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1726,
+    "action": {
+      "MouseMove": {
+        "x": 245,
+        "y": 70
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1734,
+    "action": {
+      "MouseMove": {
+        "x": 235,
+        "y": 73
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1742,
+    "action": {
+      "MouseMove": {
+        "x": 222,
+        "y": 74
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1750,
+    "action": {
+      "MouseMove": {
+        "x": 210,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1758,
+    "action": {
+      "MouseMove": {
+        "x": 197,
+        "y": 79
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1766,
+    "action": {
+      "MouseMove": {
+        "x": 184,
+        "y": 81
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1774,
+    "action": {
+      "MouseMove": {
+        "x": 173,
+        "y": 84
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1780,
+    "action": {
+      "MouseMove": {
+        "x": 158,
+        "y": 86
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1788,
+    "action": {
+      "MouseMove": {
+        "x": 148,
+        "y": 86
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1796,
+    "action": {
+      "MouseMove": {
+        "x": 140,
+        "y": 87
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1804,
+    "action": {
+      "MouseMove": {
+        "x": 133,
+        "y": 88
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1812,
+    "action": {
+      "MouseMove": {
+        "x": 125,
+        "y": 88
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1820,
+    "action": {
+      "MouseMove": {
+        "x": 119,
+        "y": 90
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1828,
+    "action": {
+      "MouseMove": {
+        "x": 112,
+        "y": 90
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1836,
+    "action": {
+      "MouseMove": {
+        "x": 108,
+        "y": 91
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1844,
+    "action": {
+      "MouseMove": {
+        "x": 102,
+        "y": 91
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1850,
+    "action": {
+      "MouseMove": {
+        "x": 99,
+        "y": 92
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1858,
+    "action": {
+      "MouseMove": {
+        "x": 98,
+        "y": 92
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1866,
+    "action": {
+      "MouseMove": {
+        "x": 97,
+        "y": 92
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1898,
+    "action": {
+      "MouseMove": {
+        "x": 97,
+        "y": 91
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1914,
+    "action": {
+      "MouseMove": {
+        "x": 97,
+        "y": 90
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1920,
+    "action": {
+      "MouseMove": {
+        "x": 96,
+        "y": 90
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1928,
+    "action": {
+      "MouseMove": {
+        "x": 96,
+        "y": 89
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1936,
+    "action": {
+      "MouseMove": {
+        "x": 95,
+        "y": 89
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1960,
+    "action": {
+      "MouseMove": {
+        "x": 95,
+        "y": 88
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1976,
+    "action": {
+      "MouseMove": {
+        "x": 94,
+        "y": 87
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1984,
+    "action": {
+      "MouseMove": {
+        "x": 94,
+        "y": 86
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1990,
+    "action": {
+      "MouseMove": {
+        "x": 93,
+        "y": 86
+      }
+    }
+  },
+  {
+    "timestamp_ms": 1998,
+    "action": {
+      "MouseMove": {
+        "x": 93,
+        "y": 85
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2006,
+    "action": {
+      "MouseMove": {
+        "x": 92,
+        "y": 84
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2014,
+    "action": {
+      "MouseMove": {
+        "x": 92,
+        "y": 83
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2022,
+    "action": {
+      "MouseMove": {
+        "x": 91,
+        "y": 83
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2030,
+    "action": {
+      "MouseMove": {
+        "x": 91,
+        "y": 82
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2038,
+    "action": {
+      "MouseMove": {
+        "x": 90,
+        "y": 81
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2054,
+    "action": {
+      "MouseMove": {
+        "x": 90,
+        "y": 80
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2060,
+    "action": {
+      "MouseMove": {
+        "x": 89,
+        "y": 80
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2076,
+    "action": {
+      "MouseMove": {
+        "x": 88,
+        "y": 79
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2084,
+    "action": {
+      "MouseMove": {
+        "x": 86,
+        "y": 78
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2092,
+    "action": {
+      "MouseMove": {
+        "x": 85,
+        "y": 78
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2100,
+    "action": {
+      "MouseMove": {
+        "x": 83,
+        "y": 78
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2108,
+    "action": {
+      "MouseMove": {
+        "x": 81,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2116,
+    "action": {
+      "MouseMove": {
+        "x": 79,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2124,
+    "action": {
+      "MouseMove": {
+        "x": 77,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2130,
+    "action": {
+      "MouseMove": {
+        "x": 75,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2138,
+    "action": {
+      "MouseMove": {
+        "x": 72,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2146,
+    "action": {
+      "MouseMove": {
+        "x": 70,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2154,
+    "action": {
+      "MouseMove": {
+        "x": 67,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2162,
+    "action": {
+      "MouseMove": {
+        "x": 64,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2170,
+    "action": {
+      "MouseMove": {
+        "x": 61,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2178,
+    "action": {
+      "MouseMove": {
+        "x": 59,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2186,
+    "action": {
+      "MouseMove": {
+        "x": 58,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2270,
+    "action": {
+      "MouseDown": {
+        "button": "Left",
+        "x": 58,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 2372,
+    "action": {
+      "MouseUp": {
+        "button": "Left",
+        "x": 58,
+        "y": 77
+      }
+    }
+  },
+  {
+    "timestamp_ms": 4808,
+    "action": {
+      "MouseMove": {
+        "x": 58,
+        "y": 78
+      }
+    }
+  },
+  {
+    "timestamp_ms": 4816,
+    "action": {
+      "MouseMove": {
+        "x": 59,
+        "y": 78
+      }
+    }
+  },
+  {
+    "timestamp_ms": 4830,
+    "action": {
+      "MouseMove": {
+        "x": 59,
+        "y": 79
+      }
+    }
+  },
+  {
+    "timestamp_ms": 4846,
+    "action": {
+      "MouseMove": {
+        "x": 59,
+        "y": 80
+      }
+    }
+  },
+  {
+    "timestamp_ms": 4884,
+    "action": {
+      "MouseMove": {
+        "x": 59,
+        "y": 80
+      }
+    }
+  },
+  {
+    "timestamp_ms": 4908,
+    "action": {
+      "MouseMove": {
+        "x": 59,
+        "y": 81
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6340,
+    "action": {
+      "MouseMove": {
+        "x": 60,
+        "y": 81
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6348,
+    "action": {
+      "MouseMove": {
+        "x": 61,
+        "y": 81
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6357,
+    "action": {
+      "MouseMove": {
+        "x": 64,
+        "y": 81
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6364,
+    "action": {
+      "MouseMove": {
+        "x": 66,
+        "y": 81
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6370,
+    "action": {
+      "MouseMove": {
+        "x": 69,
+        "y": 82
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6378,
+    "action": {
+      "MouseMove": {
+        "x": 73,
+        "y": 82
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6387,
+    "action": {
+      "MouseMove": {
+        "x": 76,
+        "y": 83
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6394,
+    "action": {
+      "MouseMove": {
+        "x": 82,
+        "y": 83
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6402,
+    "action": {
+      "MouseMove": {
+        "x": 90,
+        "y": 84
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6410,
+    "action": {
+      "MouseMove": {
+        "x": 100,
+        "y": 86
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6418,
+    "action": {
+      "MouseMove": {
+        "x": 111,
+        "y": 87
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6426,
+    "action": {
+      "MouseMove": {
+        "x": 126,
+        "y": 91
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6434,
+    "action": {
+      "MouseMove": {
+        "x": 145,
+        "y": 94
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6440,
+    "action": {
+      "MouseMove": {
+        "x": 171,
+        "y": 98
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6448,
+    "action": {
+      "MouseMove": {
+        "x": 199,
+        "y": 104
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6457,
+    "action": {
+      "MouseMove": {
+        "x": 235,
+        "y": 110
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6465,
+    "action": {
+      "MouseMove": {
+        "x": 275,
+        "y": 116
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6472,
+    "action": {
+      "MouseMove": {
+        "x": 319,
+        "y": 124
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6480,
+    "action": {
+      "MouseMove": {
+        "x": 363,
+        "y": 132
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6488,
+    "action": {
+      "MouseMove": {
+        "x": 411,
+        "y": 138
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6496,
+    "action": {
+      "MouseMove": {
+        "x": 461,
+        "y": 144
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6504,
+    "action": {
+      "MouseMove": {
+        "x": 509,
+        "y": 150
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6510,
+    "action": {
+      "MouseMove": {
+        "x": 557,
+        "y": 156
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6519,
+    "action": {
+      "MouseMove": {
+        "x": 605,
+        "y": 160
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6526,
+    "action": {
+      "MouseMove": {
+        "x": 653,
+        "y": 160
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6534,
+    "action": {
+      "MouseMove": {
+        "x": 701,
+        "y": 162
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6542,
+    "action": {
+      "MouseMove": {
+        "x": 751,
+        "y": 164
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6550,
+    "action": {
+      "MouseMove": {
+        "x": 799,
+        "y": 164
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6558,
+    "action": {
+      "MouseMove": {
+        "x": 847,
+        "y": 164
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6566,
+    "action": {
+      "MouseMove": {
+        "x": 891,
+        "y": 164
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6574,
+    "action": {
+      "MouseMove": {
+        "x": 935,
+        "y": 162
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6580,
+    "action": {
+      "MouseMove": {
+        "x": 975,
+        "y": 162
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6588,
+    "action": {
+      "MouseMove": {
+        "x": 1011,
+        "y": 160
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6596,
+    "action": {
+      "MouseMove": {
+        "x": 1045,
+        "y": 160
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6604,
+    "action": {
+      "MouseMove": {
+        "x": 1077,
+        "y": 158
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6612,
+    "action": {
+      "MouseMove": {
+        "x": 1105,
+        "y": 154
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6621,
+    "action": {
+      "MouseMove": {
+        "x": 1133,
+        "y": 154
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6628,
+    "action": {
+      "MouseMove": {
+        "x": 1159,
+        "y": 152
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6636,
+    "action": {
+      "MouseMove": {
+        "x": 1183,
+        "y": 152
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6644,
+    "action": {
+      "MouseMove": {
+        "x": 1205,
+        "y": 152
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6652,
+    "action": {
+      "MouseMove": {
+        "x": 1225,
+        "y": 150
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6658,
+    "action": {
+      "MouseMove": {
+        "x": 1243,
+        "y": 148
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6666,
+    "action": {
+      "MouseMove": {
+        "x": 1260,
+        "y": 148
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6674,
+    "action": {
+      "MouseMove": {
+        "x": 1277,
+        "y": 148
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6682,
+    "action": {
+      "MouseMove": {
+        "x": 1290,
+        "y": 147
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6690,
+    "action": {
+      "MouseMove": {
+        "x": 1308,
+        "y": 147
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6698,
+    "action": {
+      "MouseMove": {
+        "x": 1323,
+        "y": 145
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6707,
+    "action": {
+      "MouseMove": {
+        "x": 1336,
+        "y": 143
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6714,
+    "action": {
+      "MouseMove": {
+        "x": 1349,
+        "y": 142
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6722,
+    "action": {
+      "MouseMove": {
+        "x": 1363,
+        "y": 140
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6729,
+    "action": {
+      "MouseMove": {
+        "x": 1378,
+        "y": 138
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6736,
+    "action": {
+      "MouseMove": {
+        "x": 1392,
+        "y": 136
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6744,
+    "action": {
+      "MouseMove": {
+        "x": 1406,
+        "y": 133
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6752,
+    "action": {
+      "MouseMove": {
+        "x": 1422,
+        "y": 133
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6760,
+    "action": {
+      "MouseMove": {
+        "x": 1433,
+        "y": 131
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6768,
+    "action": {
+      "MouseMove": {
+        "x": 1446,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6776,
+    "action": {
+      "MouseMove": {
+        "x": 1457,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6785,
+    "action": {
+      "MouseMove": {
+        "x": 1464,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6793,
+    "action": {
+      "MouseMove": {
+        "x": 1472,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6798,
+    "action": {
+      "MouseMove": {
+        "x": 1480,
+        "y": 124
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6806,
+    "action": {
+      "MouseMove": {
+        "x": 1488,
+        "y": 122
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6814,
+    "action": {
+      "MouseMove": {
+        "x": 1495,
+        "y": 122
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6823,
+    "action": {
+      "MouseMove": {
+        "x": 1501,
+        "y": 121
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6830,
+    "action": {
+      "MouseMove": {
+        "x": 1509,
+        "y": 120
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6838,
+    "action": {
+      "MouseMove": {
+        "x": 1517,
+        "y": 120
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6846,
+    "action": {
+      "MouseMove": {
+        "x": 1526,
+        "y": 120
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6854,
+    "action": {
+      "MouseMove": {
+        "x": 1534,
+        "y": 121
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6860,
+    "action": {
+      "MouseMove": {
+        "x": 1543,
+        "y": 123
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6868,
+    "action": {
+      "MouseMove": {
+        "x": 1551,
+        "y": 124
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6876,
+    "action": {
+      "MouseMove": {
+        "x": 1559,
+        "y": 124
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6884,
+    "action": {
+      "MouseMove": {
+        "x": 1567,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6892,
+    "action": {
+      "MouseMove": {
+        "x": 1575,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6900,
+    "action": {
+      "MouseMove": {
+        "x": 1586,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6908,
+    "action": {
+      "MouseMove": {
+        "x": 1594,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6916,
+    "action": {
+      "MouseMove": {
+        "x": 1603,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6924,
+    "action": {
+      "MouseMove": {
+        "x": 1611,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6930,
+    "action": {
+      "MouseMove": {
+        "x": 1618,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6939,
+    "action": {
+      "MouseMove": {
+        "x": 1627,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6946,
+    "action": {
+      "MouseMove": {
+        "x": 1632,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6954,
+    "action": {
+      "MouseMove": {
+        "x": 1637,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6963,
+    "action": {
+      "MouseMove": {
+        "x": 1641,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6970,
+    "action": {
+      "MouseMove": {
+        "x": 1645,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6979,
+    "action": {
+      "MouseMove": {
+        "x": 1651,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6987,
+    "action": {
+      "MouseMove": {
+        "x": 1654,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 6995,
+    "action": {
+      "MouseMove": {
+        "x": 1658,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7003,
+    "action": {
+      "MouseMove": {
+        "x": 1664,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7008,
+    "action": {
+      "MouseMove": {
+        "x": 1668,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7017,
+    "action": {
+      "MouseMove": {
+        "x": 1674,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7025,
+    "action": {
+      "MouseMove": {
+        "x": 1679,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7033,
+    "action": {
+      "MouseMove": {
+        "x": 1685,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7041,
+    "action": {
+      "MouseMove": {
+        "x": 1691,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7048,
+    "action": {
+      "MouseMove": {
+        "x": 1697,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7057,
+    "action": {
+      "MouseMove": {
+        "x": 1705,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7064,
+    "action": {
+      "MouseMove": {
+        "x": 1710,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7073,
+    "action": {
+      "MouseMove": {
+        "x": 1716,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7078,
+    "action": {
+      "MouseMove": {
+        "x": 1721,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7087,
+    "action": {
+      "MouseMove": {
+        "x": 1724,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7095,
+    "action": {
+      "MouseMove": {
+        "x": 1730,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7103,
+    "action": {
+      "MouseMove": {
+        "x": 1735,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7111,
+    "action": {
+      "MouseMove": {
+        "x": 1739,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7119,
+    "action": {
+      "MouseMove": {
+        "x": 1745,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7127,
+    "action": {
+      "MouseMove": {
+        "x": 1750,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7135,
+    "action": {
+      "MouseMove": {
+        "x": 1756,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7140,
+    "action": {
+      "MouseMove": {
+        "x": 1759,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7149,
+    "action": {
+      "MouseMove": {
+        "x": 1764,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7156,
+    "action": {
+      "MouseMove": {
+        "x": 1767,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7164,
+    "action": {
+      "MouseMove": {
+        "x": 1770,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7173,
+    "action": {
+      "MouseMove": {
+        "x": 1773,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7180,
+    "action": {
+      "MouseMove": {
+        "x": 1776,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7189,
+    "action": {
+      "MouseMove": {
+        "x": 1779,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7197,
+    "action": {
+      "MouseMove": {
+        "x": 1782,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7205,
+    "action": {
+      "MouseMove": {
+        "x": 1785,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7213,
+    "action": {
+      "MouseMove": {
+        "x": 1789,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7218,
+    "action": {
+      "MouseMove": {
+        "x": 1792,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7226,
+    "action": {
+      "MouseMove": {
+        "x": 1794,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7234,
+    "action": {
+      "MouseMove": {
+        "x": 1796,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7242,
+    "action": {
+      "MouseMove": {
+        "x": 1798,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7251,
+    "action": {
+      "MouseMove": {
+        "x": 1800,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7259,
+    "action": {
+      "MouseMove": {
+        "x": 1802,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7267,
+    "action": {
+      "MouseMove": {
+        "x": 1803,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7274,
+    "action": {
+      "MouseMove": {
+        "x": 1805,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7282,
+    "action": {
+      "MouseMove": {
+        "x": 1806,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7289,
+    "action": {
+      "MouseMove": {
+        "x": 1808,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7297,
+    "action": {
+      "MouseMove": {
+        "x": 1809,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7305,
+    "action": {
+      "MouseMove": {
+        "x": 1811,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7313,
+    "action": {
+      "MouseMove": {
+        "x": 1813,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7329,
+    "action": {
+      "MouseMove": {
+        "x": 1814,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7345,
+    "action": {
+      "MouseMove": {
+        "x": 1815,
+        "y": 125
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7391,
+    "action": {
+      "MouseMove": {
+        "x": 1816,
+        "y": 126
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7407,
+    "action": {
+      "MouseMove": {
+        "x": 1817,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7423,
+    "action": {
+      "MouseMove": {
+        "x": 1818,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7429,
+    "action": {
+      "MouseMove": {
+        "x": 1819,
+        "y": 127
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7437,
+    "action": {
+      "MouseMove": {
+        "x": 1819,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7461,
+    "action": {
+      "MouseMove": {
+        "x": 1820,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7499,
+    "action": {
+      "MouseMove": {
+        "x": 1820,
+        "y": 128
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7507,
+    "action": {
+      "MouseMove": {
+        "x": 1820,
+        "y": 129
+      }
+    }
+  },
+  {
+    "timestamp_ms": 7515,
+    "action": {
+      "MouseMove": {
+        "x": 1821,
+        "y": 129
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8473,
+    "action": {
+      "MouseDown": {
+        "button": "Left",
+        "x": 1821,
+        "y": 129
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8613,
+    "action": {
+      "MouseUp": {
+        "button": "Left",
+        "x": 1821,
+        "y": 129
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8861,
+    "action": {
+      "MouseMove": {
+        "x": 1821,
+        "y": 129
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8869,
+    "action": {
+      "MouseMove": {
+        "x": 1819,
+        "y": 130
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8877,
+    "action": {
+      "MouseMove": {
+        "x": 1814,
+        "y": 132
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8885,
+    "action": {
+      "MouseMove": {
+        "x": 1808,
+        "y": 135
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8893,
+    "action": {
+      "MouseMove": {
+        "x": 1800,
+        "y": 138
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8901,
+    "action": {
+      "MouseMove": {
+        "x": 1789,
+        "y": 142
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8907,
+    "action": {
+      "MouseMove": {
+        "x": 1772,
+        "y": 148
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8915,
+    "action": {
+      "MouseMove": {
+        "x": 1752,
+        "y": 154
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8923,
+    "action": {
+      "MouseMove": {
+        "x": 1733,
+        "y": 160
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8931,
+    "action": {
+      "MouseMove": {
+        "x": 1711,
+        "y": 166
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8939,
+    "action": {
+      "MouseMove": {
+        "x": 1691,
+        "y": 176
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8947,
+    "action": {
+      "MouseMove": {
+        "x": 1667,
+        "y": 184
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8955,
+    "action": {
+      "MouseMove": {
+        "x": 1643,
+        "y": 194
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8963,
+    "action": {
+      "MouseMove": {
+        "x": 1619,
+        "y": 206
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8971,
+    "action": {
+      "MouseMove": {
+        "x": 1595,
+        "y": 216
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8977,
+    "action": {
+      "MouseMove": {
+        "x": 1571,
+        "y": 228
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8985,
+    "action": {
+      "MouseMove": {
+        "x": 1547,
+        "y": 240
+      }
+    }
+  },
+  {
+    "timestamp_ms": 8993,
+    "action": {
+      "MouseMove": {
+        "x": 1523,
+        "y": 254
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9001,
+    "action": {
+      "MouseMove": {
+        "x": 1499,
+        "y": 270
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9009,
+    "action": {
+      "MouseMove": {
+        "x": 1475,
+        "y": 284
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9017,
+    "action": {
+      "MouseMove": {
+        "x": 1451,
+        "y": 298
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9025,
+    "action": {
+      "MouseMove": {
+        "x": 1427,
+        "y": 314
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9033,
+    "action": {
+      "MouseMove": {
+        "x": 1401,
+        "y": 332
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9041,
+    "action": {
+      "MouseMove": {
+        "x": 1377,
+        "y": 346
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9047,
+    "action": {
+      "MouseMove": {
+        "x": 1355,
+        "y": 364
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9055,
+    "action": {
+      "MouseMove": {
+        "x": 1331,
+        "y": 380
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9063,
+    "action": {
+      "MouseMove": {
+        "x": 1311,
+        "y": 398
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9071,
+    "action": {
+      "MouseMove": {
+        "x": 1289,
+        "y": 416
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9079,
+    "action": {
+      "MouseMove": {
+        "x": 1269,
+        "y": 434
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9087,
+    "action": {
+      "MouseMove": {
+        "x": 1249,
+        "y": 452
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9095,
+    "action": {
+      "MouseMove": {
+        "x": 1231,
+        "y": 468
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9103,
+    "action": {
+      "MouseMove": {
+        "x": 1213,
+        "y": 484
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9111,
+    "action": {
+      "MouseMove": {
+        "x": 1193,
+        "y": 498
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9117,
+    "action": {
+      "MouseMove": {
+        "x": 1173,
+        "y": 512
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9125,
+    "action": {
+      "MouseMove": {
+        "x": 1155,
+        "y": 524
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9133,
+    "action": {
+      "MouseMove": {
+        "x": 1137,
+        "y": 536
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9141,
+    "action": {
+      "MouseMove": {
+        "x": 1121,
+        "y": 548
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9149,
+    "action": {
+      "MouseMove": {
+        "x": 1108,
+        "y": 557
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9157,
+    "action": {
+      "MouseMove": {
+        "x": 1096,
+        "y": 566
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9165,
+    "action": {
+      "MouseMove": {
+        "x": 1088,
+        "y": 570
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9173,
+    "action": {
+      "MouseMove": {
+        "x": 1081,
+        "y": 576
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9181,
+    "action": {
+      "MouseMove": {
+        "x": 1074,
+        "y": 582
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9187,
+    "action": {
+      "MouseMove": {
+        "x": 1066,
+        "y": 588
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9195,
+    "action": {
+      "MouseMove": {
+        "x": 1060,
+        "y": 593
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9203,
+    "action": {
+      "MouseMove": {
+        "x": 1055,
+        "y": 598
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9211,
+    "action": {
+      "MouseMove": {
+        "x": 1048,
+        "y": 603
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9219,
+    "action": {
+      "MouseMove": {
+        "x": 1044,
+        "y": 607
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9227,
+    "action": {
+      "MouseMove": {
+        "x": 1039,
+        "y": 612
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9235,
+    "action": {
+      "MouseMove": {
+        "x": 1032,
+        "y": 616
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9243,
+    "action": {
+      "MouseMove": {
+        "x": 1028,
+        "y": 620
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9251,
+    "action": {
+      "MouseMove": {
+        "x": 1023,
+        "y": 625
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9257,
+    "action": {
+      "MouseMove": {
+        "x": 1016,
+        "y": 629
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9265,
+    "action": {
+      "MouseMove": {
+        "x": 1010,
+        "y": 634
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9273,
+    "action": {
+      "MouseMove": {
+        "x": 1004,
+        "y": 638
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9281,
+    "action": {
+      "MouseMove": {
+        "x": 998,
+        "y": 641
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9289,
+    "action": {
+      "MouseMove": {
+        "x": 992,
+        "y": 644
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9297,
+    "action": {
+      "MouseMove": {
+        "x": 987,
+        "y": 647
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9305,
+    "action": {
+      "MouseMove": {
+        "x": 981,
+        "y": 650
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9313,
+    "action": {
+      "MouseMove": {
+        "x": 974,
+        "y": 652
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9321,
+    "action": {
+      "MouseMove": {
+        "x": 969,
+        "y": 654
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9327,
+    "action": {
+      "MouseMove": {
+        "x": 964,
+        "y": 655
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9335,
+    "action": {
+      "MouseMove": {
+        "x": 959,
+        "y": 659
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9343,
+    "action": {
+      "MouseMove": {
+        "x": 955,
+        "y": 660
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9351,
+    "action": {
+      "MouseMove": {
+        "x": 951,
+        "y": 663
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9359,
+    "action": {
+      "MouseMove": {
+        "x": 949,
+        "y": 665
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9367,
+    "action": {
+      "MouseMove": {
+        "x": 947,
+        "y": 667
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9375,
+    "action": {
+      "MouseMove": {
+        "x": 945,
+        "y": 669
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9383,
+    "action": {
+      "MouseMove": {
+        "x": 942,
+        "y": 671
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9391,
+    "action": {
+      "MouseMove": {
+        "x": 941,
+        "y": 674
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9397,
+    "action": {
+      "MouseMove": {
+        "x": 939,
+        "y": 676
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9405,
+    "action": {
+      "MouseMove": {
+        "x": 937,
+        "y": 678
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9413,
+    "action": {
+      "MouseMove": {
+        "x": 936,
+        "y": 680
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9421,
+    "action": {
+      "MouseMove": {
+        "x": 934,
+        "y": 683
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9429,
+    "action": {
+      "MouseMove": {
+        "x": 933,
+        "y": 685
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9437,
+    "action": {
+      "MouseMove": {
+        "x": 931,
+        "y": 687
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9445,
+    "action": {
+      "MouseMove": {
+        "x": 930,
+        "y": 689
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9453,
+    "action": {
+      "MouseMove": {
+        "x": 928,
+        "y": 692
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9461,
+    "action": {
+      "MouseMove": {
+        "x": 927,
+        "y": 694
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9467,
+    "action": {
+      "MouseMove": {
+        "x": 927,
+        "y": 696
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9475,
+    "action": {
+      "MouseMove": {
+        "x": 927,
+        "y": 698
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9483,
+    "action": {
+      "MouseMove": {
+        "x": 927,
+        "y": 700
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9491,
+    "action": {
+      "MouseMove": {
+        "x": 926,
+        "y": 702
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9499,
+    "action": {
+      "MouseMove": {
+        "x": 926,
+        "y": 704
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9507,
+    "action": {
+      "MouseMove": {
+        "x": 926,
+        "y": 705
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9515,
+    "action": {
+      "MouseMove": {
+        "x": 927,
+        "y": 707
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9523,
+    "action": {
+      "MouseMove": {
+        "x": 927,
+        "y": 709
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9531,
+    "action": {
+      "MouseMove": {
+        "x": 928,
+        "y": 712
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9539,
+    "action": {
+      "MouseMove": {
+        "x": 929,
+        "y": 714
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9545,
+    "action": {
+      "MouseMove": {
+        "x": 930,
+        "y": 716
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9553,
+    "action": {
+      "MouseMove": {
+        "x": 930,
+        "y": 719
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9561,
+    "action": {
+      "MouseMove": {
+        "x": 931,
+        "y": 722
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9569,
+    "action": {
+      "MouseMove": {
+        "x": 932,
+        "y": 725
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9577,
+    "action": {
+      "MouseMove": {
+        "x": 933,
+        "y": 728
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9585,
+    "action": {
+      "MouseMove": {
+        "x": 935,
+        "y": 731
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9593,
+    "action": {
+      "MouseMove": {
+        "x": 936,
+        "y": 734
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9601,
+    "action": {
+      "MouseMove": {
+        "x": 937,
+        "y": 736
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9607,
+    "action": {
+      "MouseMove": {
+        "x": 938,
+        "y": 739
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9615,
+    "action": {
+      "MouseMove": {
+        "x": 939,
+        "y": 742
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9623,
+    "action": {
+      "MouseMove": {
+        "x": 940,
+        "y": 745
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9631,
+    "action": {
+      "MouseMove": {
+        "x": 941,
+        "y": 747
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9639,
+    "action": {
+      "MouseMove": {
+        "x": 941,
+        "y": 750
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9647,
+    "action": {
+      "MouseMove": {
+        "x": 942,
+        "y": 752
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9655,
+    "action": {
+      "MouseMove": {
+        "x": 943,
+        "y": 755
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9663,
+    "action": {
+      "MouseMove": {
+        "x": 943,
+        "y": 757
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9671,
+    "action": {
+      "MouseMove": {
+        "x": 944,
+        "y": 759
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9677,
+    "action": {
+      "MouseMove": {
+        "x": 945,
+        "y": 761
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9685,
+    "action": {
+      "MouseMove": {
+        "x": 946,
+        "y": 763
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9693,
+    "action": {
+      "MouseMove": {
+        "x": 947,
+        "y": 764
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9701,
+    "action": {
+      "MouseMove": {
+        "x": 947,
+        "y": 765
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9709,
+    "action": {
+      "MouseMove": {
+        "x": 948,
+        "y": 767
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9717,
+    "action": {
+      "MouseMove": {
+        "x": 948,
+        "y": 768
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9725,
+    "action": {
+      "MouseMove": {
+        "x": 949,
+        "y": 770
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9733,
+    "action": {
+      "MouseMove": {
+        "x": 950,
+        "y": 771
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9741,
+    "action": {
+      "MouseMove": {
+        "x": 950,
+        "y": 773
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9747,
+    "action": {
+      "MouseMove": {
+        "x": 951,
+        "y": 774
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9755,
+    "action": {
+      "MouseMove": {
+        "x": 951,
+        "y": 776
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9763,
+    "action": {
+      "MouseMove": {
+        "x": 951,
+        "y": 777
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9771,
+    "action": {
+      "MouseMove": {
+        "x": 950,
+        "y": 778
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9779,
+    "action": {
+      "MouseMove": {
+        "x": 951,
+        "y": 779
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9787,
+    "action": {
+      "MouseMove": {
+        "x": 950,
+        "y": 780
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9795,
+    "action": {
+      "MouseMove": {
+        "x": 950,
+        "y": 782
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9803,
+    "action": {
+      "MouseMove": {
+        "x": 950,
+        "y": 783
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9811,
+    "action": {
+      "MouseMove": {
+        "x": 950,
+        "y": 784
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9819,
+    "action": {
+      "MouseMove": {
+        "x": 949,
+        "y": 785
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9825,
+    "action": {
+      "MouseMove": {
+        "x": 949,
+        "y": 786
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9841,
+    "action": {
+      "MouseMove": {
+        "x": 948,
+        "y": 787
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9849,
+    "action": {
+      "MouseMove": {
+        "x": 948,
+        "y": 788
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9857,
+    "action": {
+      "MouseMove": {
+        "x": 947,
+        "y": 789
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9865,
+    "action": {
+      "MouseMove": {
+        "x": 946,
+        "y": 790
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9873,
+    "action": {
+      "MouseMove": {
+        "x": 945,
+        "y": 791
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9881,
+    "action": {
+      "MouseMove": {
+        "x": 944,
+        "y": 791
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9887,
+    "action": {
+      "MouseMove": {
+        "x": 943,
+        "y": 792
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9897,
+    "action": {
+      "MouseMove": {
+        "x": 942,
+        "y": 793
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9903,
+    "action": {
+      "MouseMove": {
+        "x": 941,
+        "y": 794
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9911,
+    "action": {
+      "MouseMove": {
+        "x": 939,
+        "y": 796
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9919,
+    "action": {
+      "MouseMove": {
+        "x": 937,
+        "y": 797
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9928,
+    "action": {
+      "MouseMove": {
+        "x": 935,
+        "y": 798
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9935,
+    "action": {
+      "MouseMove": {
+        "x": 933,
+        "y": 799
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9943,
+    "action": {
+      "MouseMove": {
+        "x": 930,
+        "y": 800
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9951,
+    "action": {
+      "MouseMove": {
+        "x": 927,
+        "y": 801
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9957,
+    "action": {
+      "MouseMove": {
+        "x": 924,
+        "y": 802
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9965,
+    "action": {
+      "MouseMove": {
+        "x": 921,
+        "y": 803
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9973,
+    "action": {
+      "MouseMove": {
+        "x": 918,
+        "y": 803
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9981,
+    "action": {
+      "MouseMove": {
+        "x": 915,
+        "y": 803
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9989,
+    "action": {
+      "MouseMove": {
+        "x": 913,
+        "y": 804
+      }
+    }
+  },
+  {
+    "timestamp_ms": 9997,
+    "action": {
+      "MouseMove": {
+        "x": 909,
+        "y": 804
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10005,
+    "action": {
+      "MouseMove": {
+        "x": 906,
+        "y": 804
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10013,
+    "action": {
+      "MouseMove": {
+        "x": 903,
+        "y": 804
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10021,
+    "action": {
+      "MouseMove": {
+        "x": 900,
+        "y": 804
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10027,
+    "action": {
+      "MouseMove": {
+        "x": 896,
+        "y": 804
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10035,
+    "action": {
+      "MouseMove": {
+        "x": 893,
+        "y": 803
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10043,
+    "action": {
+      "MouseMove": {
+        "x": 891,
+        "y": 803
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10051,
+    "action": {
+      "MouseMove": {
+        "x": 889,
+        "y": 803
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10059,
+    "action": {
+      "MouseMove": {
+        "x": 887,
+        "y": 802
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10067,
+    "action": {
+      "MouseMove": {
+        "x": 886,
+        "y": 801
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10075,
+    "action": {
+      "MouseMove": {
+        "x": 884,
+        "y": 801
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10083,
+    "action": {
+      "MouseMove": {
+        "x": 883,
+        "y": 800
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10091,
+    "action": {
+      "MouseMove": {
+        "x": 882,
+        "y": 799
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10097,
+    "action": {
+      "MouseMove": {
+        "x": 881,
+        "y": 798
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10105,
+    "action": {
+      "MouseMove": {
+        "x": 880,
+        "y": 798
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10113,
+    "action": {
+      "MouseMove": {
+        "x": 878,
+        "y": 797
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10121,
+    "action": {
+      "MouseMove": {
+        "x": 877,
+        "y": 796
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10129,
+    "action": {
+      "MouseMove": {
+        "x": 875,
+        "y": 795
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10137,
+    "action": {
+      "MouseMove": {
+        "x": 874,
+        "y": 794
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10145,
+    "action": {
+      "MouseMove": {
+        "x": 872,
+        "y": 793
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10153,
+    "action": {
+      "MouseMove": {
+        "x": 871,
+        "y": 792
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10161,
+    "action": {
+      "MouseMove": {
+        "x": 869,
+        "y": 791
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10167,
+    "action": {
+      "MouseMove": {
+        "x": 868,
+        "y": 790
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10175,
+    "action": {
+      "MouseMove": {
+        "x": 867,
+        "y": 789
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10183,
+    "action": {
+      "MouseMove": {
+        "x": 866,
+        "y": 789
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10191,
+    "action": {
+      "MouseMove": {
+        "x": 865,
+        "y": 788
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10200,
+    "action": {
+      "MouseMove": {
+        "x": 864,
+        "y": 787
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10207,
+    "action": {
+      "MouseMove": {
+        "x": 863,
+        "y": 786
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10215,
+    "action": {
+      "MouseMove": {
+        "x": 862,
+        "y": 785
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10223,
+    "action": {
+      "MouseMove": {
+        "x": 861,
+        "y": 784
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10231,
+    "action": {
+      "MouseMove": {
+        "x": 860,
+        "y": 784
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10237,
+    "action": {
+      "MouseMove": {
+        "x": 860,
+        "y": 783
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10245,
+    "action": {
+      "MouseMove": {
+        "x": 859,
+        "y": 783
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10261,
+    "action": {
+      "MouseMove": {
+        "x": 858,
+        "y": 783
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10307,
+    "action": {
+      "MouseMove": {
+        "x": 858,
+        "y": 783
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10323,
+    "action": {
+      "MouseMove": {
+        "x": 858,
+        "y": 783
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10385,
+    "action": {
+      "MouseMove": {
+        "x": 858,
+        "y": 782
+      }
+    }
+  },
+  {
+    "timestamp_ms": 10738,
+    "action": {
+      "KeyText": {
+        "text": "ControlLeft"
+      }
+    }
+  },
+  {
+    "timestamp_ms": 11351,
+    "action": {
+      "MouseMove": {
+        "x": 858,
+        "y": 782
+      }
+    }
+  },
+  {
+    "timestamp_ms": 11365,
+    "action": {
+      "KeyText": {
+        "text": "KeyC"
+      }
+    }
+  }
+]
